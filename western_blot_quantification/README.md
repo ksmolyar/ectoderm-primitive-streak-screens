@@ -1,5 +1,5 @@
 # western_blot_quantification
 
-Quantification of western blots.
+Western blot quantification (SPOP knockdown, UBE2Z knockout).
 
 _Scripts to be added._
