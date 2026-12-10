@@ -1,0 +1,897 @@
+Gene/Compound,Dataset,Correlation,Log10 q-value
+UBE2Z,"CRISPR (DepMap Public 26Q3+Score, Chronos)",1.000,-1e+100
+SB 505124,GDSC2 (log2 AUC),0.401,-3.424
+CTNNB1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.377,-43.745
+TCF7L2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.372,-42.541
+HNF4A,Expression (Short-read) Public 26Q3,-0.315,-28.047
+CDX2,Expression (Short-read) Public 26Q3,-0.308,-26.402
+EPS8L3,Expression (Short-read) Public 26Q3,-0.303,-25.811
+TSPAN8,Expression (Short-read) Public 26Q3,-0.291,-23.859
+TMEM132C,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.290,-2.678
+PHGR1,Expression (Short-read) Public 26Q3,-0.290,-23.362
+KCNE3,Expression (Short-read) Public 26Q3,-0.290,-23.006
+CDH17,Expression (Short-read) Public 26Q3,-0.288,-23.161
+NXPE1,Expression (Short-read) Public 26Q3,-0.283,-21.807
+ANKS4B,Expression (Short-read) Public 26Q3,-0.279,-21.623
+HNF1A,Expression (Short-read) Public 26Q3,-0.278,-21.385
+IHH,Expression (Short-read) Public 26Q3,-0.275,-20.960
+VIL1,Expression (Short-read) Public 26Q3,-0.275,-21.144
+ANKRD40CL,Expression (Short-read) Public 26Q3,-0.274,-20.792
+CLRN3,Expression (Short-read) Public 26Q3,-0.272,-20.560
+GUCA2A,Expression (Short-read) Public 26Q3,-0.271,-19.824
+LGALS4,Expression (Short-read) Public 26Q3,-0.269,-20.398
+FOXA3,Expression (Short-read) Public 26Q3,-0.269,-20.022
+NHERF4,Expression (Short-read) Public 26Q3,-0.268,-19.631
+CCDC170,Expression (Short-read) Public 26Q3,-0.268,-19.241
+GPA33,Expression (Short-read) Public 26Q3,-0.267,-19.669
+RNF43,Expression (Short-read) Public 26Q3,-0.267,-19.554
+TRIM15,Expression (Short-read) Public 26Q3,-0.265,-19.529
+BCL2L15,Expression (Short-read) Public 26Q3,-0.264,-19.367
+GIPC2,Expression (Short-read) Public 26Q3,-0.264,-19.440
+MOGAT3,Expression (Short-read) Public 26Q3,-0.264,-18.913
+MUC13,Expression (Short-read) Public 26Q3,-0.264,-19.372
+SEMA4G,Expression (Short-read) Public 26Q3,-0.264,-18.554
+MYO1A,Expression (Short-read) Public 26Q3,-0.263,-18.982
+ERN2,Expression (Short-read) Public 26Q3,-0.262,-19.066
+BCL2L14,Expression (Short-read) Public 26Q3,-0.260,-18.930
+AXIN2,Expression (Short-read) Public 26Q3,-0.260,-17.974
+CDX1,Expression (Short-read) Public 26Q3,-0.259,-18.124
+KRT20,Expression (Short-read) Public 26Q3,-0.258,-18.351
+USH1C,Expression (Short-read) Public 26Q3,-0.258,-18.449
+TM4SF5,Expression (Short-read) Public 26Q3,-0.257,-18.315
+SLC39A5,Expression (Short-read) Public 26Q3,-0.256,-17.413
+CCL15,Expression (Short-read) Public 26Q3,-0.252,-17.269
+GPR35,Expression (Short-read) Public 26Q3,-0.250,-17.247
+BTNL3,Expression (Short-read) Public 26Q3,-0.249,-16.614
+POF1B,Expression (Short-read) Public 26Q3,-0.249,-17.135
+TMEM45B,Expression (Short-read) Public 26Q3,-0.249,-17.388
+NR1I2,Expression (Short-read) Public 26Q3,-0.248,-16.475
+CDHR5,Expression (Short-read) Public 26Q3,-0.248,-16.774
+SH3BGRL2,Expression (Short-read) Public 26Q3,-0.248,-16.430
+IYD,Expression (Short-read) Public 26Q3,-0.248,-16.695
+SP5,Expression (Short-read) Public 26Q3,-0.246,-15.828
+TXNRD3,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.246,-1.353
+GUCY2C,Expression (Short-read) Public 26Q3,-0.245,-16.343
+PPP1R14D,Expression (Short-read) Public 26Q3,-0.245,-16.598
+AKR7A3,Expression (Short-read) Public 26Q3,-0.244,-16.422
+APOBEC1,Expression (Short-read) Public 26Q3,-0.244,-16.351
+CYP3A5,Expression (Short-read) Public 26Q3,-0.243,-16.164
+SLC6A20,Expression (Short-read) Public 26Q3,-0.242,-16.079
+AQP7,Expression (Short-read) Public 26Q3,-0.241,-15.337
+SLC44A4,Expression (Short-read) Public 26Q3,-0.240,-16.107
+JUP,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.240,-15.836
+PRAP1,Expression (Short-read) Public 26Q3,-0.239,-15.478
+URAD,Expression (Short-read) Public 26Q3,-0.239,-14.761
+SGK2,Expression (Short-read) Public 26Q3,-0.238,-15.283
+COADREAD,Subtype Matrix Public 26Q3,-0.238,-16.022
+BOWEL,Subtype Matrix Public 26Q3,-0.238,-15.976
+ASCL2,Expression (Short-read) Public 26Q3,-0.237,-14.815
+TEMSIROLIMUS,CTD^2 (log2 AUC),-0.236,-2.117
+TMEM238L,Expression (Short-read) Public 26Q3,-0.236,-15.164
+AMN,Expression (Short-read) Public 26Q3,-0.235,-14.596
+NOX1,Expression (Short-read) Public 26Q3,-0.235,-14.744
+EVX1,Expression (Short-read) Public 26Q3,-0.235,-14.208
+BMP4,Expression (Short-read) Public 26Q3,-0.235,-14.187
+TMPRSS2,Expression (Short-read) Public 26Q3,-0.232,-14.965
+MUC3A,Expression (Short-read) Public 26Q3,-0.231,-14.587
+HMGCS2,Expression (Short-read) Public 26Q3,-0.231,-14.076
+TTC7A,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.231,-14.843
+TCEA2,Expression (Short-read) Public 26Q3,0.231,-13.930
+HEPH,Expression (Short-read) Public 26Q3,-0.230,-13.903
+FABP1,Expression (Short-read) Public 26Q3,-0.229,-14.205
+DPEP1,Expression (Short-read) Public 26Q3,-0.229,-13.372
+KRAS,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.228,-14.572
+ATP10B,Expression (Short-read) Public 26Q3,-0.228,-13.533
+AOC1,Expression (Short-read) Public 26Q3,-0.227,-14.058
+CEACAM5,Expression (Short-read) Public 26Q3,-0.227,-14.391
+REG4,Expression (Short-read) Public 26Q3,-0.227,-13.992
+PDX1,Expression (Short-read) Public 26Q3,-0.226,-13.964
+PRSS3,Expression (Short-read) Public 26Q3,-0.226,-13.606
+GPX2,Expression (Short-read) Public 26Q3,-0.226,-14.109
+FUT4,Expression (Short-read) Public 26Q3,-0.226,-13.411
+C9orf152,Expression (Short-read) Public 26Q3,-0.225,-14.211
+SLC52A3,Expression (Short-read) Public 26Q3,-0.225,-14.059
+LY6G6D,Expression (Short-read) Public 26Q3,-0.225,-13.109
+TMEM150B,Expression (Short-read) Public 26Q3,-0.224,-13.450
+FUT2,Expression (Short-read) Public 26Q3,-0.223,-13.695
+SFTA2,Expression (Short-read) Public 26Q3,-0.223,-13.445
+TMC5,Expression (Short-read) Public 26Q3,-0.222,-13.661
+CIST1,Expression (Short-read) Public 26Q3,-0.221,-13.325
+ZNF304,Expression (Short-read) Public 26Q3,0.221,-12.304
+LGR5,Expression (Short-read) Public 26Q3,-0.221,-12.301
+CAPN8,Expression (Short-read) Public 26Q3,-0.219,-13.056
+BTNL8,Expression (Short-read) Public 26Q3,-0.218,-12.595
+CYP2S1,Expression (Short-read) Public 26Q3,-0.217,-12.668
+SACK1E,Expression (Short-read) Public 26Q3,-0.217,-13.020
+LRRC66,Expression (Short-read) Public 26Q3,-0.217,-12.081
+PRR15L,Expression (Short-read) Public 26Q3,-0.216,-13.151
+KCNQ1,Expression (Short-read) Public 26Q3,-0.216,-12.909
+MEP1A,Expression (Short-read) Public 26Q3,-0.215,-12.202
+SLC6A7,Expression (Short-read) Public 26Q3,-0.215,-11.872
+IGFL4,Expression (Short-read) Public 26Q3,-0.215,-11.845
+RFX7,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.215,-1.295
+AUSTOCYSTIN D,CTD^2 (log2 AUC),0.214,-3.356
+RNF128,Expression (Short-read) Public 26Q3,-0.214,-12.183
+HOXA13,Expression (Short-read) Public 26Q3,-0.213,-11.355
+LYZ,Expression (Short-read) Public 26Q3,-0.213,-12.522
+ISX,Expression (Short-read) Public 26Q3,-0.213,-11.882
+SPINK1,Expression (Short-read) Public 26Q3,-0.213,-12.228
+GJB1,Expression (Short-read) Public 26Q3,-0.212,-12.111
+ACOT11,Expression (Short-read) Public 26Q3,-0.212,-11.506
+CD207,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.212,-1.041
+RAB10,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.212,-12.700
+TMEM139,Expression (Short-read) Public 26Q3,-0.212,-11.914
+SMAGP,Expression (Short-read) Public 26Q3,-0.211,-11.687
+SMIM32,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.211,-1.197
+KRABD3,Expression (Short-read) Public 26Q3,0.211,-11.919
+PRR15,Expression (Short-read) Public 26Q3,-0.211,-12.261
+DCAF7,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.211,-1.886
+GLYCTK,Expression (Short-read) Public 26Q3,-0.210,-10.927
+SSBP2,Expression (Short-read) Public 26Q3,0.210,-11.213
+SHLD3,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.210,-1.019
+SLC5A10,Damaging Mutations (Public 26Q3),-0.209,-11.806
+UBA6,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.209,-11.935
+GCNT3,Expression (Short-read) Public 26Q3,-0.209,-11.798
+ZNF703,Expression (Short-read) Public 26Q3,-0.208,-11.166
+FA2H,Expression (Short-read) Public 26Q3,-0.208,-11.980
+HSD17B2,Expression (Short-read) Public 26Q3,-0.208,-10.921
+IL22RA1,Expression (Short-read) Public 26Q3,-0.207,-11.404
+CLOMIFENE,PRISM Repurposing Secondary (log2 AUC),0.207,-1.716
+ARHGAP32,Expression (Short-read) Public 26Q3,-0.207,-10.827
+PPP1R1B,Expression (Short-read) Public 26Q3,-0.206,-11.839
+NR3C1,Expression (Short-read) Public 26Q3,0.206,-10.905
+HNRNPH1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.206,-11.934
+HNF4G,Expression (Short-read) Public 26Q3,-0.206,-11.284
+TLDC2,Expression (Short-read) Public 26Q3,-0.205,-11.354
+PLEKHG6,Expression (Short-read) Public 26Q3,-0.205,-11.483
+IL20RA,Expression (Short-read) Public 26Q3,-0.204,-11.410
+DNAH3,Expression (Short-read) Public 26Q3,-0.204,-10.704
+PPP1R36,Expression (Short-read) Public 26Q3,-0.204,-10.989
+EDAR,Expression (Short-read) Public 26Q3,-0.204,-10.869
+VILL,Expression (Short-read) Public 26Q3,-0.204,-10.824
+SLC12A2,Expression (Short-read) Public 26Q3,-0.203,-10.796
+TRIM10,Expression (Short-read) Public 26Q3,-0.202,-10.296
+HHLA2,Expression (Short-read) Public 26Q3,-0.202,-10.681
+CFTR,Expression (Short-read) Public 26Q3,-0.202,-10.408
+GOLT1A,Expression (Short-read) Public 26Q3,-0.202,-11.177
+PHETA1,Expression (Short-read) Public 26Q3,-0.201,-9.845
+CYP2B6,Expression (Short-read) Public 26Q3,-0.201,-10.643
+AGR3,Expression (Short-read) Public 26Q3,-0.201,-11.159
+BNIP5,Expression (Short-read) Public 26Q3,-0.200,-11.155
+DDC,Expression (Short-read) Public 26Q3,-0.200,-10.418
+HOXB6,Expression (Short-read) Public 26Q3,-0.200,-9.709
+A1CF,Expression (Short-read) Public 26Q3,-0.200,-10.311
+C3orf85,Expression (Short-read) Public 26Q3,-0.200,-9.901
+GIP,Copy Number WGS Public 26Q3 (log2),-0.200,-9.018
+MSX2,Expression (Short-read) Public 26Q3,-0.199,-9.703
+CYP2J2,Expression (Short-read) Public 26Q3,-0.199,-10.230
+CDC42EP5,Expression (Short-read) Public 26Q3,-0.199,-10.096
+PRELID2,Expression (Short-read) Public 26Q3,-0.199,-9.578
+NXPE2,Expression (Short-read) Public 26Q3,-0.198,-9.509
+MUC17,Expression (Short-read) Public 26Q3,-0.198,-10.201
+NOSTRIN,Expression (Short-read) Public 26Q3,-0.198,-10.443
+FOXQ1,Expression (Short-read) Public 26Q3,-0.198,-10.491
+PLS1,Expression (Short-read) Public 26Q3,-0.198,-10.703
+QL-VIII-58,GDSC1 (log2 AUC),-0.198,-1.327
+SHH,Expression (Short-read) Public 26Q3,-0.198,-10.272
+PVALEF,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.198,-1.025
+PPARG,Expression (Short-read) Public 26Q3,-0.197,-10.303
+QKI,Expression (Short-read) Public 26Q3,0.197,-10.602
+POU5F1B,Expression (Short-read) Public 26Q3,-0.197,-9.817
+CRIPTO,Expression (Short-read) Public 26Q3,-0.197,-9.321
+ANKRD22,Expression (Short-read) Public 26Q3,-0.197,-10.623
+EVL,Expression (Short-read) Public 26Q3,0.197,-10.072
+MSN,Expression (Short-read) Public 26Q3,0.196,-10.625
+STPG4,Expression (Short-read) Public 26Q3,-0.196,-9.855
+SLCO2B1,Expression (Short-read) Public 26Q3,-0.196,-9.533
+AGR2,Expression (Short-read) Public 26Q3,-0.196,-10.601
+NR1H3,Expression (Short-read) Public 26Q3,-0.196,-9.545
+LIPH,Expression (Short-read) Public 26Q3,-0.196,-10.415
+CEACAM6,Expression (Short-read) Public 26Q3,-0.195,-10.507
+CTSE,Expression (Short-read) Public 26Q3,-0.195,-10.243
+TMPRSS4,Expression (Short-read) Public 26Q3,-0.195,-10.383
+ARL14,Expression (Short-read) Public 26Q3,-0.194,-10.086
+SLC16A5,Expression (Short-read) Public 26Q3,-0.194,-9.943
+LRRC19,Expression (Short-read) Public 26Q3,-0.194,-9.327
+HOXB8,Copy Number WGS Public 26Q3 (log2),-0.194,-8.404
+ERLN,Expression (Short-read) Public 26Q3,-0.194,-10.042
+HOXB6,Copy Number WGS Public 26Q3 (log2),-0.194,-8.367
+HGD,Expression (Short-read) Public 26Q3,-0.194,-10.072
+ATP5MC1,Copy Number WGS Public 26Q3 (log2),-0.194,-8.352
+CIDEC,Expression (Short-read) Public 26Q3,-0.194,-9.243
+UBR1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.193,-9.810
+TRIM31,Expression (Short-read) Public 26Q3,-0.193,-10.068
+CYP4F12,Expression (Short-read) Public 26Q3,-0.193,-9.914
+GLOD5,Expression (Short-read) Public 26Q3,-0.193,-10.270
+TCAF2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.193,-1.126
+TNFSF15,Expression (Short-read) Public 26Q3,-0.193,-9.914
+CLDN2,Expression (Short-read) Public 26Q3,-0.193,-9.913
+MANSC1,Expression (Short-read) Public 26Q3,-0.193,-9.966
+TMT1B,Expression (Short-read) Public 26Q3,-0.193,-9.317
+PIP5K1B,Expression (Short-read) Public 26Q3,-0.192,-10.102
+HOXB3,Copy Number WGS Public 26Q3 (log2),-0.192,-8.194
+IGF2BP1,Copy Number WGS Public 26Q3 (log2),-0.192,-8.131
+FASN,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.192,-9.985
+TCF7L2,Expression (Short-read) Public 26Q3,-0.191,-9.152
+HOXB4,Copy Number WGS Public 26Q3 (log2),-0.191,-8.088
+AGMAT,Expression (Short-read) Public 26Q3,-0.191,-9.138
+C4BPB,Expression (Short-read) Public 26Q3,-0.191,-9.094
+SMIM31,Expression (Short-read) Public 26Q3,-0.190,-9.722
+HOXB7,Copy Number WGS Public 26Q3 (log2),-0.190,-8.006
+KLK1,Expression (Short-read) Public 26Q3,-0.190,-9.432
+S100P,Expression (Short-read) Public 26Q3,-0.190,-9.934
+COAD,Subtype Matrix Public 26Q3,-0.190,-9.598
+BRD-K70511574,CTD^2 (log2 AUC),-0.190,-2.706
+SPACA4,Expression (Short-read) Public 26Q3,-0.190,-9.141
+UNC93A,Expression (Short-read) Public 26Q3,-0.189,-9.466
+TST,Expression (Short-read) Public 26Q3,-0.189,-9.577
+SELENBP1,Expression (Short-read) Public 26Q3,-0.189,-9.236
+CTDSPL,Expression (Short-read) Public 26Q3,-0.189,-9.036
+KALRN,Expression (Short-read) Public 26Q3,-0.189,-8.716
+CALML4,Expression (Short-read) Public 26Q3,-0.189,-9.113
+IL17RE,Expression (Short-read) Public 26Q3,-0.189,-9.636
+ST6GALNAC1,Expression (Short-read) Public 26Q3,-0.188,-9.402
+ABI3,Copy Number WGS Public 26Q3 (log2),-0.188,-7.747
+ADAP1,Expression (Short-read) Public 26Q3,-0.188,-9.513
+SNF8,Copy Number WGS Public 26Q3 (log2),-0.187,-7.689
+HOXB9,Copy Number WGS Public 26Q3 (log2),-0.187,-7.685
+SLC35D2,Expression (Short-read) Public 26Q3,-0.187,-9.013
+DOK4,Expression (Short-read) Public 26Q3,-0.187,-8.182
+NPFFR1,Expression (Short-read) Public 26Q3,-0.187,-8.182
+SOWAHB,Expression (Short-read) Public 26Q3,-0.187,-9.530
+CA13,Expression (Short-read) Public 26Q3,-0.186,-8.619
+MISP,Expression (Short-read) Public 26Q3,-0.186,-9.441
+ACY1,Expression (Short-read) Public 26Q3,-0.186,-8.134
+NKD1,Expression (Short-read) Public 26Q3,-0.186,-8.426
+FNBP1,Expression (Short-read) Public 26Q3,0.186,-8.595
+HNF1A,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.186,-9.545
+C2orf72,Expression (Short-read) Public 26Q3,-0.186,-8.656
+SULT1C3,Expression (Short-read) Public 26Q3,-0.186,-8.745
+PLA2G4F,Expression (Short-read) Public 26Q3,-0.185,-9.368
+AIFM3,Expression (Short-read) Public 26Q3,-0.185,-8.625
+B4GALNT2,Copy Number WGS Public 26Q3 (log2),-0.185,-7.467
+HOXB13,Copy Number WGS Public 26Q3 (log2),-0.185,-7.452
+CALCOCO2,Copy Number WGS Public 26Q3 (log2),-0.185,-7.449
+WDR64,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.185,-1.271
+NUDT4,Expression (Short-read) Public 26Q3,-0.185,-8.291
+MGAM2,Expression (Short-read) Public 26Q3,-0.185,-8.890
+FERMT1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.185,-9.506
+HOXB5,Copy Number WGS Public 26Q3 (log2),-0.185,-7.412
+ONECUT3,Expression (Short-read) Public 26Q3,-0.185,-8.534
+RNASE1,Expression (Short-read) Public 26Q3,-0.184,-8.907
+IGFL2,Expression (Short-read) Public 26Q3,-0.184,-7.904
+LMO7,Expression (Short-read) Public 26Q3,-0.184,-7.886
+GNGT2,Copy Number WGS Public 26Q3 (log2),-0.184,-7.288
+GALNT5,Expression (Short-read) Public 26Q3,-0.183,-8.400
+ACSL5,Expression (Short-read) Public 26Q3,-0.183,-8.795
+UBE2Z,Copy Number WGS Public 26Q3 (log2),-0.183,-7.257
+PRAC1,Copy Number WGS Public 26Q3 (log2),-0.183,-7.253
+PIWIL4,Expression (Short-read) Public 26Q3,-0.183,-8.388
+SERINC5,Expression (Short-read) Public 26Q3,-0.183,-8.251
+FAM151A,Expression (Short-read) Public 26Q3,-0.183,-7.760
+FFAR4,Expression (Short-read) Public 26Q3,-0.183,-8.601
+SLC9A2,Expression (Short-read) Public 26Q3,-0.183,-8.707
+KLF5,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.183,-9.085
+VSIG10,Expression (Short-read) Public 26Q3,-0.183,-8.117
+ARHGEF38,Expression (Short-read) Public 26Q3,-0.182,-9.110
+NSC48300,CTD^2 (log2 AUC),-0.182,-2.811
+B3GNT3,Expression (Short-read) Public 26Q3,-0.182,-8.920
+HPGD,Expression (Short-read) Public 26Q3,-0.182,-8.260
+PRR15L,Copy Number WGS Public 26Q3 (log2),-0.181,-7.074
+PCK1,Expression (Short-read) Public 26Q3,-0.181,-8.818
+DNMBP,Expression (Short-read) Public 26Q3,-0.181,-7.556
+HNMT,Expression (Short-read) Public 26Q3,-0.181,-7.899
+ROCK2,Expression (Short-read) Public 26Q3,-0.181,-7.541
+GATA6,Expression (Short-read) Public 26Q3,-0.181,-8.319
+CEACAM1,Expression (Short-read) Public 26Q3,-0.181,-8.645
+SLC5A1,Expression (Short-read) Public 26Q3,-0.181,-9.183
+CCL24,Expression (Short-read) Public 26Q3,-0.180,-8.492
+FUT6,Expression (Short-read) Public 26Q3,-0.180,-8.310
+COPZ2,Copy Number WGS Public 26Q3 (log2),-0.180,-6.960
+FAM3D,Expression (Short-read) Public 26Q3,-0.180,-8.972
+NXPE4,Expression (Short-read) Public 26Q3,-0.180,-7.438
+TJP3,Expression (Short-read) Public 26Q3,-0.180,-8.943
+HOXB2,Copy Number WGS Public 26Q3 (log2),-0.180,-6.896
+FOXA2,Expression (Short-read) Public 26Q3,-0.180,-8.409
+PHOSPHO1,Copy Number WGS Public 26Q3 (log2),-0.180,-6.877
+B3GALT5,Expression (Short-read) Public 26Q3,-0.179,-8.166
+OVOL1,Expression (Short-read) Public 26Q3,-0.179,-8.816
+HKDC1,Expression (Short-read) Public 26Q3,-0.179,-7.985
+MAP4K5,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.178,-1.201
+SLC26A3,Expression (Short-read) Public 26Q3,-0.178,-7.848
+DKK4,Expression (Short-read) Public 26Q3,-0.178,-8.189
+ZNF512B,Expression (Short-read) Public 26Q3,0.178,-8.252
+ABCC6,Expression (Short-read) Public 26Q3,-0.178,-7.500
+PLBD1,Expression (Short-read) Public 26Q3,-0.178,-8.099
+VSIG2,Expression (Short-read) Public 26Q3,-0.178,-8.197
+LRRC8C,Expression (Short-read) Public 26Q3,0.178,-7.796
+MOB3A,Expression (Short-read) Public 26Q3,0.177,-7.878
+CDK5RAP3,Copy Number WGS Public 26Q3 (log2),-0.177,-6.662
+DNAJC22,Expression (Short-read) Public 26Q3,-0.177,-7.131
+PRAC2,Copy Number WGS Public 26Q3 (log2),-0.176,-6.496
+FAM117A,Copy Number WGS Public 26Q3 (log2),-0.175,-6.477
+CAPN15,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.175,-7.499
+SP2,Copy Number WGS Public 26Q3 (log2),-0.175,-6.446
+SNX11,Copy Number WGS Public 26Q3 (log2),-0.175,-6.417
+SRD5A2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.175,-1.407
+CBX1,Copy Number WGS Public 26Q3 (log2),-0.175,-6.404
+PNPO,Copy Number WGS Public 26Q3 (log2),-0.175,-6.400
+SLC38A3,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.174,-1.460
+GATA6,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.174,-7.622
+NFE2L1,Copy Number WGS Public 26Q3 (log2),-0.174,-6.285
+LY-2183240,CTD^2 (log2 AUC),-0.173,-2.296
+HOXB1,Copy Number WGS Public 26Q3 (log2),-0.173,-6.218
+SLC35B1,Copy Number WGS Public 26Q3 (log2),-0.172,-6.156
+SIROLIMUS:BORTEZOMIB (250:1 MOL/MOL),CTD^2 (log2 AUC),-0.172,-2.516
+ID2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.171,-6.920
+PEVONEDISTAT,CTD^2 (log2 AUC),-0.170,-2.024
+LRRC46,Copy Number WGS Public 26Q3 (log2),-0.170,-5.925
+SB-225002,CTD^2 (log2 AUC),-0.169,-2.332
+SELUMETINIB:BRD-A02303741 (4:1 MOL/MOL),CTD^2 (log2 AUC),0.169,-1.922
+CAL-101,CTD^2 (log2 AUC),-0.169,-1.940
+ZNF652,Copy Number WGS Public 26Q3 (log2),-0.169,-5.816
+SKAP1,Copy Number WGS Public 26Q3 (log2),-0.169,-5.812
+TENIPOSIDE,CTD^2 (log2 AUC),-0.168,-1.106
+KRAS,Subtype Matrix Public 26Q3,-0.168,-7.209
+NMS-E973,PRISM Repurposing Secondary (log2 AUC),-0.167,-1.019
+NAIP,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.167,-1.194
+LRRC9,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.167,-1.072
+APC,Damaging Mutations (Public 26Q3),-0.167,-6.802
+OSBPL7,Copy Number WGS Public 26Q3 (log2),-0.166,-5.607
+PHB1,Copy Number WGS Public 26Q3 (log2),-0.166,-5.599
+HTRA1,Damaging Mutations (Public 26Q3),-0.166,-6.779
+KRTAP9-3,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.166,-1.942
+KATNA1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.166,-7.441
+RIGOSERTIB,CTD^2 (log2 AUC),-0.166,-2.063
+DCX,Damaging Mutations (Public 26Q3),-0.166,-6.415
+NGFR,Copy Number WGS Public 26Q3 (log2),-0.165,-5.513
+XYLT2,Copy Number WGS Public 26Q3 (log2),-0.165,-5.489
+UBE2D2,Damaging Mutations (Public 26Q3),-0.165,-6.366
+MRPL10,Copy Number WGS Public 26Q3 (log2),-0.164,-5.398
+NICLOSAMIDE,CTD^2 (log2 AUC),-0.164,-2.164
+POLI,Copy Number WGS Public 26Q3 (log2),0.164,-6.051
+TTLL6,Copy Number WGS Public 26Q3 (log2),-0.163,-5.330
+SPOP,Copy Number WGS Public 26Q3 (log2),-0.163,-5.324
+SPINT2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.163,-7.069
+CAPIVASERTIB,GDSC1 (log2 AUC),-0.162,-1.818
+STARD6,Copy Number WGS Public 26Q3 (log2),0.162,-5.982
+FZD5,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.161,-7.519
+PPP1R9B,Copy Number WGS Public 26Q3 (log2),-0.161,-5.107
+KRASp.G12,Subtype Matrix Public 26Q3,-0.161,-6.405
+SELUMETINIB:UNC0638 (4:1 MOL/MOL),CTD^2 (log2 AUC),0.161,-1.744
+MBD2,Copy Number WGS Public 26Q3 (log2),0.160,-5.700
+GRP,Copy Number WGS Public 26Q3 (log2),0.160,-5.699
+APC_LoF,Subtype Matrix Public 26Q3,-0.159,-6.043
+LMAN1,Copy Number WGS Public 26Q3 (log2),0.159,-5.511
+TAC4,Copy Number WGS Public 26Q3 (log2),-0.159,-4.899
+TBKBP1,Copy Number WGS Public 26Q3 (log2),-0.158,-4.863
+YAP1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.158,-5.933
+SP6,Copy Number WGS Public 26Q3 (log2),-0.157,-4.788
+MILR1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.157,-1.172
+NXPH3,Copy Number WGS Public 26Q3 (log2),-0.157,-4.762
+LLGL2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.157,-6.576
+C18orf54,Copy Number WGS Public 26Q3 (log2),0.157,-5.530
+PHLORETIN,CTD^2 (log2 AUC),-0.157,-2.089
+TMEM92,Copy Number WGS Public 26Q3 (log2),-0.157,-4.730
+CPLX4,Copy Number WGS Public 26Q3 (log2),0.157,-5.420
+SCRN2,Copy Number WGS Public 26Q3 (log2),-0.156,-4.700
+DYNAP,Copy Number WGS Public 26Q3 (log2),0.156,-5.392
+RAX,Copy Number WGS Public 26Q3 (log2),0.156,-5.392
+SAMD14,Copy Number WGS Public 26Q3 (log2),-0.156,-4.684
+LRRC59,Copy Number WGS Public 26Q3 (log2),-0.156,-4.676
+CCBE1,Copy Number WGS Public 26Q3 (log2),0.156,-5.371
+CCDC68,Copy Number WGS Public 26Q3 (log2),0.156,-5.347
+RAB27B,Copy Number WGS Public 26Q3 (log2),0.156,-5.366
+COL1A1,Copy Number WGS Public 26Q3 (log2),-0.156,-4.630
+BRD-K66453893,CTD^2 (log2 AUC),-0.155,-2.038
+DLX4,Copy Number WGS Public 26Q3 (log2),-0.155,-4.603
+SMAD4,Copy Number WGS Public 26Q3 (log2),0.155,-5.447
+SGCA,Copy Number WGS Public 26Q3 (log2),-0.155,-4.541
+SSRCC,Subtype Matrix Public 26Q3,-0.154,-5.782
+USTAD,Subtype Matrix Public 26Q3,-0.154,-5.782
+HSBP1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.154,-5.284
+MRPL55,Damaging Mutations (Public 26Q3),-0.154,-5.284
+MAPK8IP2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.154,-1.138
+EME1,Copy Number WGS Public 26Q3 (log2),-0.154,-4.455
+MRPL27,Copy Number WGS Public 26Q3 (log2),-0.153,-4.452
+CDK9_5038,GDSC2 (log2 AUC),-0.153,-1.373
+WDR7,Copy Number WGS Public 26Q3 (log2),0.153,-5.067
+ACSF2,Copy Number WGS Public 26Q3 (log2),-0.153,-4.433
+SMAD7,Copy Number WGS Public 26Q3 (log2),0.153,-5.034
+IPO13,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.153,-5.459
+ML311,CTD^2 (log2 AUC),-0.153,-1.566
+ZBTB17,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.153,-6.493
+SEC11C,Copy Number WGS Public 26Q3 (log2),0.153,-5.182
+TCF4,Copy Number WGS Public 26Q3 (log2),0.153,-5.239
+CHAD,Copy Number WGS Public 26Q3 (log2),-0.153,-4.393
+KAT7,Copy Number WGS Public 26Q3 (log2),-0.153,-4.386
+KLF3,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.152,-5.940
+TBX21,Copy Number WGS Public 26Q3 (log2),-0.152,-4.340
+SEPANTRONIUM BROMIDE,GDSC2 (log2 AUC),-0.152,-1.288
+READ,Subtype Matrix Public 26Q3,-0.152,-5.086
+GABRR3,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.152,-1.026
+ULK1_4989,GDSC2 (log2 AUC),-0.152,-1.403
+ML239,CTD^2 (log2 AUC),-0.152,-1.469
+TXNL1,Copy Number WGS Public 26Q3 (log2),0.152,-5.067
+ALPK2,Copy Number WGS Public 26Q3 (log2),0.151,-5.061
+MALT1,Copy Number WGS Public 26Q3 (log2),0.151,-5.125
+ZNF532,Copy Number WGS Public 26Q3 (log2),0.151,-5.110
+NEDD4L,Copy Number WGS Public 26Q3 (log2),0.151,-5.041
+HNF4A,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.151,-6.158
+YWHAZ,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.151,-1.737
+FY026,GDSC1 (log2 AUC),-0.151,-1.575
+SIROLIMUS,CTD^2 (log2 AUC),-0.151,-1.810
+CDX2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.151,-5.400
+CACNA1G,Copy Number WGS Public 26Q3 (log2),-0.151,-4.200
+AP1M1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.150,-5.911
+SOX9,Damaging Mutations (Public 26Q3),-0.150,-4.896
+SERPINB13,Copy Number WGS Public 26Q3 (log2),0.150,-4.650
+F2RL1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.150,-5.814
+REPLIGEN 136,CTD^2 (log2 AUC),-0.150,-1.721
+EZR,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.150,-6.004
+RPL17-C18orf32,Copy Number WGS Public 26Q3 (log2),0.150,-4.960
+KPNB1,Copy Number WGS Public 26Q3 (log2),-0.149,-4.096
+CTIF,Copy Number WGS Public 26Q3 (log2),0.149,-4.871
+SERPINB3,Copy Number WGS Public 26Q3 (log2),0.149,-4.693
+SKI,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.149,-4.783
+SERPINB12,Copy Number WGS Public 26Q3 (log2),0.149,-4.550
+RSAD1,Copy Number WGS Public 26Q3 (log2),-0.149,-4.050
+RPL17,Copy Number WGS Public 26Q3 (log2),0.149,-4.825
+FECH,Copy Number WGS Public 26Q3 (log2),0.148,-4.873
+FY012,GDSC1 (log2 AUC),-0.148,-1.767
+EPN3,Copy Number WGS Public 26Q3 (log2),-0.148,-4.009
+DCC,Copy Number WGS Public 26Q3 (log2),0.148,-4.837
+SELUMETINIB:PLX-4032 (8:1 MOL/MOL),CTD^2 (log2 AUC),0.148,-1.314
+ATP8B1,Copy Number WGS Public 26Q3 (log2),0.148,-4.763
+ST8SIA3,Copy Number WGS Public 26Q3 (log2),0.148,-4.823
+HTR7,Damaging Mutations (Public 26Q3),-0.148,-4.986
+ABCC3,Copy Number WGS Public 26Q3 (log2),-0.148,-3.971
+CASK,Damaging Mutations (Public 26Q3),-0.148,-4.664
+DYM,Copy Number WGS Public 26Q3 (log2),0.148,-4.862
+CCN6,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.148,-5.892
+SERPINB11,Copy Number WGS Public 26Q3 (log2),0.148,-4.435
+SEMA3B,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.148,-1.106
+SOX9,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.147,-5.436
+VPS4B,Copy Number WGS Public 26Q3 (log2),0.147,-4.575
+C18orf32,Copy Number WGS Public 26Q3 (log2),0.146,-4.709
+MDIVI-1,CTD^2 (log2 AUC),-0.146,-1.452
+KRASp.G12D,Subtype Matrix Public 26Q3,-0.146,-4.525
+SPATA20,Copy Number WGS Public 26Q3 (log2),-0.146,-3.938
+MRO,Copy Number WGS Public 26Q3 (log2),0.146,-4.732
+NARS1,Copy Number WGS Public 26Q3 (log2),0.146,-4.723
+MMGT1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.146,-4.968
+SMAD4,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.146,-4.790
+MAPK4,Copy Number WGS Public 26Q3 (log2),0.146,-4.706
+AGR2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.146,-5.072
+ELOA2,Copy Number WGS Public 26Q3 (log2),0.145,-4.528
+SMAD2,Copy Number WGS Public 26Q3 (log2),0.145,-4.449
+TEMSIROLIMUS,PRISM Repurposing Secondary (log2 AUC),-0.145,-1.167
+SERPINB4,Copy Number WGS Public 26Q3 (log2),0.145,-4.212
+IER3IP1,Copy Number WGS Public 26Q3 (log2),0.145,-4.491
+C8orf33,Damaging Mutations (Public 26Q3),-0.144,-4.351
+PRDX1,Damaging Mutations (Public 26Q3),-0.144,-4.336
+KDSR,Copy Number WGS Public 26Q3 (log2),0.144,-4.428
+ONECUT2,Copy Number WGS Public 26Q3 (log2),0.143,-4.500
+NPEPPS,Copy Number WGS Public 26Q3 (log2),-0.143,-3.569
+SIRPA,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.143,-1.921
+BMPR1A,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.143,-4.516
+SERPINB5,Copy Number WGS Public 26Q3 (log2),0.143,-4.259
+SKOR2,Copy Number WGS Public 26Q3 (log2),0.143,-4.328
+BOD1L2,Copy Number WGS Public 26Q3 (log2),0.143,-4.327
+GIP,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.143,-5.025
+SERPINB7,Copy Number WGS Public 26Q3 (log2),0.142,-4.140
+SMIM21,Copy Number WGS Public 26Q3 (log2),0.142,-4.000
+MEX3C,Copy Number WGS Public 26Q3 (log2),0.142,-4.362
+PHLPP1,Copy Number WGS Public 26Q3 (log2),0.142,-4.352
+HSBP1L1,Copy Number WGS Public 26Q3 (log2),0.142,-3.980
+LIPG,Copy Number WGS Public 26Q3 (log2),0.142,-4.336
+CNDP1,Copy Number WGS Public 26Q3 (log2),0.142,-4.091
+ANKRD40,Copy Number WGS Public 26Q3 (log2),-0.142,-3.487
+NETO1,Copy Number WGS Public 26Q3 (log2),0.142,-3.884
+MST 312,CTD^2 (log2 AUC),-0.141,-1.286
+BCL2,Copy Number WGS Public 26Q3 (log2),0.141,-4.291
+CYB5A,Copy Number WGS Public 26Q3 (log2),0.141,-3.920
+AK-55409,CTD^2 (log2 AUC),-0.141,-1.171
+MCM5,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.141,-4.163
+DIPK1C,Copy Number WGS Public 26Q3 (log2),0.141,-4.031
+TRIAZOLOTHIADIAZINE,CTD^2 (log2 AUC),-0.141,-1.684
+MAGEB10,Damaging Mutations (Public 26Q3),-0.141,-4.393
+BCL2L1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.141,-5.002
+TSHZ1,Copy Number WGS Public 26Q3 (log2),0.141,-3.888
+MBD1,Copy Number WGS Public 26Q3 (log2),0.141,-4.242
+MC4R,Copy Number WGS Public 26Q3 (log2),0.141,-4.169
+ZNF407,Copy Number WGS Public 26Q3 (log2),0.141,-3.867
+OR13C4,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.141,-4.387
+MYCBPAP,Copy Number WGS Public 26Q3 (log2),-0.140,-3.383
+TOM1L1,Copy Number WGS Public 26Q3 (log2),-0.140,-3.380
+ARK2C,Copy Number WGS Public 26Q3 (log2),0.140,-4.279
+SKA1,Copy Number WGS Public 26Q3 (log2),0.140,-4.203
+HDHD2,Copy Number WGS Public 26Q3 (log2),0.140,-4.130
+NFATC1,Copy Number WGS Public 26Q3 (log2),0.140,-3.827
+PMAIP1,Copy Number WGS Public 26Q3 (log2),0.140,-4.122
+BORTEZOMIB,GDSC2 (log2 AUC),-0.140,-1.020
+DHDDS,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.140,-5.242
+CDH20,Copy Number WGS Public 26Q3 (log2),0.140,-4.174
+PTGR3,Copy Number WGS Public 26Q3 (log2),0.140,-3.794
+ELAC1,Copy Number WGS Public 26Q3 (log2),0.140,-4.259
+DLX3,Copy Number WGS Public 26Q3 (log2),-0.139,-3.604
+HYCC2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.139,-4.695
+ATP9B,Copy Number WGS Public 26Q3 (log2),0.139,-3.769
+C18orf63,Copy Number WGS Public 26Q3 (log2),0.139,-3.755
+PARD6G,Copy Number WGS Public 26Q3 (log2),0.139,-3.747
+CTDP1,Copy Number WGS Public 26Q3 (log2),0.139,-3.744
+ATE1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.139,-3.877
+PIAS2,Copy Number WGS Public 26Q3 (log2),0.139,-4.158
+LPAR6,Copy Number WGS Public 26Q3 (log2),-0.139,-3.255
+HMSD,Copy Number WGS Public 26Q3 (log2),0.139,-3.951
+RNF152,Copy Number WGS Public 26Q3 (log2),0.138,-4.125
+CNDP2,Copy Number WGS Public 26Q3 (log2),0.138,-3.824
+ARL4D,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.138,-4.868
+RFX5,Damaging Mutations (Public 26Q3),-0.138,-4.150
+SMIM36,Copy Number WGS Public 26Q3 (log2),-0.138,-3.206
+PSMD12,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.138,-5.599
+ALKAL2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.138,-5.201
+KATNAL2,Copy Number WGS Public 26Q3 (log2),0.138,-4.083
+SPAG9,Copy Number WGS Public 26Q3 (log2),-0.138,-3.180
+SLC14A1,Copy Number WGS Public 26Q3 (log2),0.138,-3.947
+MBP,Copy Number WGS Public 26Q3 (log2),0.138,-3.642
+PRRT2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.138,-5.164
+UTP18,Copy Number WGS Public 26Q3 (log2),-0.138,-3.158
+PARBENDAZOLE,CTD^2 (log2 AUC),-0.137,-1.661
+TUCATINIB,PRISM Repurposing Secondary (log2 AUC),0.137,-1.256
+RB1,Copy Number WGS Public 26Q3 (log2),-0.137,-3.130
+ZNF236,Copy Number WGS Public 26Q3 (log2),0.137,-3.603
+SEPANTRONIUM BROMIDE,CTD^2 (log2 AUC),-0.137,-1.194
+LIHB,Subtype Matrix Public 26Q3,-0.137,-3.712
+HSP90B1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.137,-4.656
+ATP1B3,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.137,-4.901
+CA10,Copy Number WGS Public 26Q3 (log2),-0.137,-3.363
+GLIS1,Copy Number WGS Public 26Q3 (log2),0.137,-3.361
+DHX34,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.137,-4.667
+CURCUMIN,CTD^2 (log2 AUC),-0.137,-1.242
+PIGN,Copy Number WGS Public 26Q3 (log2),0.137,-3.986
+GALR1,Copy Number WGS Public 26Q3 (log2),0.137,-3.559
+FXYD5,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.137,-4.600
+SETBP1,Copy Number WGS Public 26Q3 (log2),0.136,-3.971
+EPG5,Copy Number WGS Public 26Q3 (log2),0.136,-3.844
+STXBP4,Copy Number WGS Public 26Q3 (log2),-0.136,-3.063
+TIMM21,Copy Number WGS Public 26Q3 (log2),0.136,-3.532
+SSBP3,Copy Number WGS Public 26Q3 (log2),0.136,-3.049
+ME2,Copy Number WGS Public 26Q3 (log2),0.136,-4.048
+CXXC1,Copy Number WGS Public 26Q3 (log2),0.136,-3.889
+MMD,Copy Number WGS Public 26Q3 (log2),-0.136,-3.043
+ACAA2,Copy Number WGS Public 26Q3 (log2),0.136,-3.943
+SLC66A2,Copy Number WGS Public 26Q3 (log2),0.136,-3.509
+GSK461364,CTD^2 (log2 AUC),-0.136,-1.569
+AZD4547,GDSC2 (log2 AUC),0.136,-1.031
+KRAS,Hotspot Mutations (Public 26Q3),-0.136,-4.373
+ADNP2,Copy Number WGS Public 26Q3 (log2),0.135,-3.596
+YPEL5,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.135,-4.050
+YIPF1,Copy Number WGS Public 26Q3 (log2),0.135,-3.283
+ZNF346,Damaging Mutations (Public 26Q3),-0.135,-3.876
+MYO5B,Copy Number WGS Public 26Q3 (log2),0.135,-3.835
+SERPINB8,Copy Number WGS Public 26Q3 (log2),0.135,-3.668
+SLC60A1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.135,-5.040
+SERPINB10,Copy Number WGS Public 26Q3 (log2),0.135,-3.737
+WFIKKN2,Copy Number WGS Public 26Q3 (log2),-0.135,-3.006
+HLF,Copy Number WGS Public 26Q3 (log2),-0.135,-2.955
+SLC14A2,Copy Number WGS Public 26Q3 (log2),0.135,-3.890
+SERPINB2,Copy Number WGS Public 26Q3 (log2),0.135,-3.715
+ITM2B,Copy Number WGS Public 26Q3 (log2),-0.135,-3.235
+PCTP,Copy Number WGS Public 26Q3 (log2),-0.134,-3.212
+ST8SIA5,Copy Number WGS Public 26Q3 (log2),0.134,-3.752
+BORTEZOMIB,CTD^2 (log2 AUC),-0.134,-1.357
+LUC7L3,Copy Number WGS Public 26Q3 (log2),-0.134,-2.898
+TMX3,Copy Number WGS Public 26Q3 (log2),0.134,-3.586
+SLC46A3,Copy Number WGS Public 26Q3 (log2),-0.134,-3.488
+SIGLEC15,Copy Number WGS Public 26Q3 (log2),0.134,-3.562
+NAKITERPIOSIN,CTD^2 (log2 AUC),-0.134,-1.313
+PLPP3,Copy Number WGS Public 26Q3 (log2),0.134,-3.161
+CTNNB1,Hotspot Mutations (Public 26Q3),-0.134,-3.423
+MYBL2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.134,-4.626
+TNFRSF11A,Copy Number WGS Public 26Q3 (log2),0.134,-3.804
+TXNL4A,Copy Number WGS Public 26Q3 (log2),0.134,-3.325
+RABIF,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.133,-4.308
+P3R3URF,Copy Number WGS Public 26Q3 (log2),0.133,-3.135
+ZCCHC2,Copy Number WGS Public 26Q3 (log2),0.133,-3.782
+FBXO15,Copy Number WGS Public 26Q3 (log2),0.133,-3.429
+GTF3A,Copy Number WGS Public 26Q3 (log2),-0.133,-3.403
+ECHDC2,Copy Number WGS Public 26Q3 (log2),0.133,-2.795
+PACLITAXEL,CTD^2 (log2 AUC),-0.133,-1.305
+USP24,Copy Number WGS Public 26Q3 (log2),0.133,-3.093
+ARK2N,Copy Number WGS Public 26Q3 (log2),0.133,-3.565
+CBLN2,Copy Number WGS Public 26Q3 (log2),0.133,-3.420
+TMEM100,Copy Number WGS Public 26Q3 (log2),-0.133,-3.035
+DECITABINE:CARBOPLATIN (1:1 MOL/MOL),CTD^2 (log2 AUC),-0.132,-1.584
+COX11,Copy Number WGS Public 26Q3 (log2),-0.132,-2.764
+ZBTB7C,Copy Number WGS Public 26Q3 (log2),0.132,-3.603
+CYB5RL,Copy Number WGS Public 26Q3 (log2),0.132,-2.847
+RELCH,Copy Number WGS Public 26Q3 (log2),0.132,-3.655
+POMP,Copy Number WGS Public 26Q3 (log2),-0.132,-3.348
+TCEANC2,Copy Number WGS Public 26Q3 (log2),0.132,-2.837
+TSPAN1,Copy Number WGS Public 26Q3 (log2),0.132,-3.033
+POLR1D,Copy Number WGS Public 26Q3 (log2),-0.132,-3.331
+HTR2A,Copy Number WGS Public 26Q3 (log2),-0.132,-3.197
+ANKMY1,Damaging Mutations (Public 26Q3),-0.132,-3.593
+THAP11,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.132,-3.745
+MRPL37,Copy Number WGS Public 26Q3 (log2),0.132,-2.710
+KPNA3,Copy Number WGS Public 26Q3 (log2),-0.132,-3.054
+SUCLA2,Copy Number WGS Public 26Q3 (log2),-0.132,-3.180
+DMRTB1,Copy Number WGS Public 26Q3 (log2),0.132,-2.999
+CERANIB-2,CTD^2 (log2 AUC),-0.131,-1.202
+CDCP2,Copy Number WGS Public 26Q3 (log2),0.131,-3.075
+LRP8,Copy Number WGS Public 26Q3 (log2),0.131,-3.171
+IL37,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.131,-4.448
+ANKRD40CL,Copy Number WGS Public 26Q3 (log2),-0.131,-2.690
+GSX1,Copy Number WGS Public 26Q3 (log2),-0.131,-3.291
+RBFA,Copy Number WGS Public 26Q3 (log2),0.131,-3.241
+NUFIP1,Copy Number WGS Public 26Q3 (log2),-0.131,-2.984
+TXNDC9,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.131,-4.532
+LRRC42,Copy Number WGS Public 26Q3 (log2),0.131,-2.917
+BCL9L,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.131,-4.176
+MROH7,Copy Number WGS Public 26Q3 (log2),0.131,-3.144
+AICDA,Damaging Mutations (Public 26Q3),0.131,-3.229
+ESD,Copy Number WGS Public 26Q3 (log2),-0.131,-3.108
+MED4,Copy Number WGS Public 26Q3 (log2),-0.131,-2.942
+ACSL5,Copy Number WGS Public 26Q3 (log2),-0.131,-2.636
+LDLRAD1,Copy Number WGS Public 26Q3 (log2),0.131,-2.668
+DIO1,Copy Number WGS Public 26Q3 (log2),0.131,-2.936
+TUBA1B,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.131,-4.497
+KCNG2,Copy Number WGS Public 26Q3 (log2),0.131,-3.230
+NDC1,Copy Number WGS Public 26Q3 (log2),0.131,-3.105
+IGF1R,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.130,-3.831
+IKZF3,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.130,-4.116
+ATP5F1A,Copy Number WGS Public 26Q3 (log2),0.130,-3.462
+RCBTB2,Copy Number WGS Public 26Q3 (log2),-0.130,-2.611
+ANKRD49,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.130,-4.792
+LRRC8B,Copy Number WGS Public 26Q3 (log2),0.130,-3.377
+DUSP16,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.130,-4.627
+LEPTOMYCIN B,CTD^2 (log2 AUC),-0.130,-1.267
+LRRC8D,Copy Number WGS Public 26Q3 (log2),0.130,-3.286
+PDS5B,Copy Number WGS Public 26Q3 (log2),-0.130,-3.057
+LRRC41,Copy Number WGS Public 26Q3 (log2),0.130,-3.053
+DSEL,Copy Number WGS Public 26Q3 (log2),0.130,-3.367
+COG3,Copy Number WGS Public 26Q3 (log2),-0.130,-3.047
+FANCG,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.130,-4.213
+PODN,Copy Number WGS Public 26Q3 (log2),0.130,-2.964
+KTI12,Copy Number WGS Public 26Q3 (log2),0.130,-3.035
+RPL37A,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.130,-4.431
+SALL3,Copy Number WGS Public 26Q3 (log2),0.130,-3.152
+MANUMYCIN A,CTD^2 (log2 AUC),-0.129,-1.349
+HSPA12A,Copy Number WGS Public 26Q3 (log2),-0.129,-2.846
+MROH7-TTC4,Copy Number WGS Public 26Q3 (log2),0.129,-3.083
+P3R3URF-PIK3R3,Copy Number WGS Public 26Q3 (log2),0.129,-2.842
+GPALPP1,Copy Number WGS Public 26Q3 (log2),-0.129,-2.837
+LYMPH,Subtype Matrix Public 26Q3,0.129,-4.331
+SLC1A7,Copy Number WGS Public 26Q3 (log2),0.129,-3.109
+CHLORAMBUCIL,CTD^2 (log2 AUC),-0.129,-1.194
+CDK8,Copy Number WGS Public 26Q3 (log2),-0.129,-3.226
+PCSK9,Copy Number WGS Public 26Q3 (log2),0.129,-2.714
+PI 103,CTD^2 (log2 AUC),-0.129,-1.180
+RUBCNL,Copy Number WGS Public 26Q3 (log2),-0.129,-2.978
+UQCRH,Copy Number WGS Public 26Q3 (log2),0.129,-2.980
+TOB1,Copy Number WGS Public 26Q3 (log2),-0.129,-2.784
+IKZF1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.129,-4.309
+DECITABINE,CTD^2 (log2 AUC),-0.128,-1.484
+LNM,Subtype Matrix Public 26Q3,0.128,-4.183
+SOX13,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.128,-3.689
+GOLGA6B,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.127,-2.463
+DOXORUBICIN,GDSC1 (log2 AUC),-0.127,-1.364
+HOXB1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.127,-4.082
+VINCRISTINE,CTD^2 (log2 AUC),-0.127,-1.562
+TCF12,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.127,-3.794
+WDR53,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.127,-3.925
+TUBB,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.127,-4.016
+APBA1,Damaging Mutations (Public 26Q3),-0.126,-2.860
+PD318088,CTD^2 (log2 AUC),0.126,-1.031
+RAX,Damaging Mutations (Public 26Q3),-0.126,-3.136
+SEC14L1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.126,-3.903
+NKX6-2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.126,-4.095
+BI-2536,CTD^2 (log2 AUC),-0.126,-1.126
+PRIMA-1,CTD^2 (log2 AUC),-0.126,-1.389
+CHUK,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.126,-3.551
+LSM14A,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.125,-3.705
+GRK2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.125,-4.061
+ATP5MC1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.125,-3.488
+SB-743921,CTD^2 (log2 AUC),-0.125,-1.358
+CCNE2,Damaging Mutations (Public 26Q3),-0.125,-2.749
+POU5F1B,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.125,-1.048
+IPMK,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.125,-3.481
+NERATINIB,PRISM Repurposing Secondary (log2 AUC),0.124,-1.259
+MAPK10,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.124,-3.829
+GPR162,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.124,-3.912
+CCT036477,CTD^2 (log2 AUC),-0.124,-1.202
+MBN,Subtype Matrix Public 26Q3,0.124,-3.767
+CEP135,Damaging Mutations (Public 26Q3),-0.124,-2.667
+TSPAN32,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.124,-3.785
+C20orf96,Damaging Mutations (Public 26Q3),-0.124,-2.659
+SGTB,Damaging Mutations (Public 26Q3),-0.124,-2.659
+MOLIBRESIB,CTD^2 (log2 AUC),-0.124,-1.319
+IRS2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.124,-3.661
+MLN2238,CTD^2 (log2 AUC),-0.123,-1.071
+NUDCD3,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.123,-3.606
+CHRNE,Damaging Mutations (Public 26Q3),-0.122,-2.548
+OR10G9,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.122,-2.881
+HDAC1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.122,-2.984
+CAMK2G,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.122,-3.997
+ZC3H12A,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.122,-3.550
+ANKRD66,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.121,-3.303
+BRD-K34222889,CTD^2 (log2 AUC),-0.121,-1.323
+MAPK7,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.121,-3.282
+PX-12,CTD^2 (log2 AUC),-0.121,-1.335
+TCF3,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.121,-3.483
+RAB6A,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.121,-3.516
+CDS2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.121,-4.219
+GALNT5,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.121,-3.740
+OR10P1,Damaging Mutations (Public 26Q3),-0.121,-2.699
+IFI27,Damaging Mutations (Public 26Q3),-0.121,-2.699
+C15orf40,Damaging Mutations (Public 26Q3),-0.121,-2.699
+H4C1,Damaging Mutations (Public 26Q3),-0.121,-2.699
+LINC00529,Damaging Mutations (Public 26Q3),-0.121,-2.699
+EBP,Damaging Mutations (Public 26Q3),-0.121,-2.699
+CCND1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.120,-3.320
+ECM1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.120,-4.056
+SERPINA6,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.120,-3.610
+ADPRS,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.120,-3.580
+WDR49,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.120,-1.103
+THRSP,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.119,-3.847
+CDH24,Damaging Mutations (Public 26Q3),-0.119,-2.316
+OR52A1,Damaging Mutations (Public 26Q3),-0.119,-2.304
+CST6,Damaging Mutations (Public 26Q3),-0.119,-2.304
+NUP58,Damaging Mutations (Public 26Q3),-0.119,-2.304
+MTRF1,Damaging Mutations (Public 26Q3),-0.119,-2.304
+CEBPE,Damaging Mutations (Public 26Q3),-0.119,-2.304
+MOAP1,Damaging Mutations (Public 26Q3),-0.119,-2.304
+ZNF177,Damaging Mutations (Public 26Q3),-0.119,-2.304
+LIN7B,Damaging Mutations (Public 26Q3),-0.119,-2.304
+TMEM150B,Damaging Mutations (Public 26Q3),-0.119,-2.304
+TMEM184B,Damaging Mutations (Public 26Q3),-0.119,-2.304
+TMEM41A,Damaging Mutations (Public 26Q3),-0.119,-2.304
+MRFAP1,Damaging Mutations (Public 26Q3),-0.119,-2.304
+CCNJL,Damaging Mutations (Public 26Q3),-0.119,-2.304
+PXDC1,Damaging Mutations (Public 26Q3),-0.119,-2.304
+ABT1,Damaging Mutations (Public 26Q3),-0.119,-2.304
+TCF19,Damaging Mutations (Public 26Q3),-0.119,-2.304
+DRC5,Damaging Mutations (Public 26Q3),-0.119,-2.304
+STYXL1,Damaging Mutations (Public 26Q3),-0.119,-2.304
+ADAM3A,Damaging Mutations (Public 26Q3),-0.119,-2.304
+COX6C,Damaging Mutations (Public 26Q3),-0.119,-2.304
+IPPK,Damaging Mutations (Public 26Q3),-0.119,-2.304
+SH3GLB2,Damaging Mutations (Public 26Q3),-0.119,-2.304
+LTBR,Damaging Mutations (Public 26Q3),-0.119,-2.586
+DAB2IP,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.119,-2.577
+NWD2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.119,-3.957
+WDR26,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.119,-2.878
+KX2-391,CTD^2 (log2 AUC),-0.119,-1.184
+EGC,Subtype Matrix Public 26Q3,-0.119,-3.603
+PHYH,Damaging Mutations (Public 26Q3),-0.119,-2.564
+SLC35E2B,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.119,-3.893
+FDFT1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.119,-4.009
+CMTR1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.118,-3.675
+GALNT14,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.118,-2.697
+YARS1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.118,-3.208
+HTR2A,Damaging Mutations (Public 26Q3),-0.118,-2.239
+CERS6,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.118,-3.029
+SSTR5,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.118,-3.525
+MAMLD1,Damaging Mutations (Public 26Q3),-0.118,-2.518
+ETOPOSIDE,CTD^2 (log2 AUC),-0.118,-1.188
+ABI1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.118,-2.889
+EMC6,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.118,-3.081
+VAMP2,Damaging Mutations (Public 26Q3),-0.118,-2.182
+SEPSECS,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.118,-3.784
+RPS13,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.118,-4.094
+UNC80,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.117,-3.733
+LRRC20,Damaging Mutations (Public 26Q3),-0.117,-2.157
+ANXA3,Damaging Mutations (Public 26Q3),-0.117,-2.157
+ZNF322,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.117,-3.253
+BMS-754807,GDSC2 (log2 AUC),0.117,-1.026
+BRD-K80183349,CTD^2 (log2 AUC),-0.117,-1.112
+WDR87,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.117,-3.467
+ADAR,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.117,-3.076
+DOCETAXEL:TANESPIMYCIN (2:1 MOL/MOL),CTD^2 (log2 AUC),-0.117,-1.118
+AMH,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.117,-3.431
+PAWR,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.117,-2.943
+FAM53B,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.117,-2.722
+USP17L10,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.116,-2.784
+IGF2BP1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.116,-3.027
+EP300,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.116,-3.273
+CNPY2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.116,-2.548
+MYO1D,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.116,-3.402
+RGS5,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.116,-2.835
+SAXO6,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.116,-3.747
+SLURP1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.116,-3.700
+ARMC12,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.116,-3.562
+RPS10,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.116,-1.586
+ANKRD23,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.116,-3.299
+WDR47,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.116,-3.250
+PCDHGC3,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.115,-3.419
+NTM,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.115,-3.207
+TOPOTECAN,CTD^2 (log2 AUC),-0.115,-1.160
+C5orf58,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.115,-1.454
+TMEM161A,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.115,-3.564
+LRRC24,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.115,-3.010
+SETD9,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.115,-3.183
+AGR3,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.115,-3.771
+IHO1,"CRISPR (DepMap Public 26Q3+Score, Chronos)",-0.115,-3.568
+WASF2,"CRISPR (DepMap Public 26Q3+Score, Chronos)",0.114,-2.971
+ZNF83,Damaging Mutations (Public 26Q3),-0.114,-1.917
+RNF169,Damaging Mutations (Public 26Q3),-0.114,-2.203
+DTL,Damaging Mutations (Public 26Q3),-0.112,-2.243
+DOXORUBICIN,CTD^2 (log2 AUC),-0.112,-1.100
+IHH,Damaging Mutations (Public 26Q3),-0.112,-2.054
+MRPL4,Damaging Mutations (Public 26Q3),-0.112,-2.048
+DECITABINE:NAVITOCLAX (2:1 MOL/MOL),CTD^2 (log2 AUC),-0.111,-1.005
+PPARA,Damaging Mutations (Public 26Q3),-0.110,-1.622
+NVP-231,CTD^2 (log2 AUC),-0.110,-1.013
+TNFAIP1,Damaging Mutations (Public 26Q3),-0.109,-2.045
+(+)-JQ-1,CTD^2 (log2 AUC),-0.109,-1.097
+ZFAND5,Damaging Mutations (Public 26Q3),-0.109,-1.568
+IL26,Damaging Mutations (Public 26Q3),-0.109,-2.041
+SPMAP2L,Damaging Mutations (Public 26Q3),-0.109,-1.552
+DCLK1,Damaging Mutations (Public 26Q3),-0.108,-2.493
+PCM,Subtype Matrix Public 26Q3,0.108,-2.397
+PPP2R2C,Damaging Mutations (Public 26Q3),-0.108,-1.497
+MYPOP,Damaging Mutations (Public 26Q3),-0.108,-1.493
+APC,Hotspot Mutations (Public 26Q3),-0.108,-2.313
+CCT8L2,Damaging Mutations (Public 26Q3),-0.108,-1.478
+TMEM144,Damaging Mutations (Public 26Q3),-0.107,-1.443
+MTDH,Damaging Mutations (Public 26Q3),-0.107,-1.807
+ZNF433,Damaging Mutations (Public 26Q3),-0.106,-1.385
+NHL,Subtype Matrix Public 26Q3,0.106,-2.776
+CLOFARABINE,CTD^2 (log2 AUC),-0.106,-1.017
+SULF2,Damaging Mutations (Public 26Q3),-0.105,-1.492
+SUN2,Damaging Mutations (Public 26Q3),-0.104,-1.780
+LINC01141,Damaging Mutations (Public 26Q3),-0.104,-1.555
+MUL1,Damaging Mutations (Public 26Q3),-0.104,-1.555
+BLZF1,Damaging Mutations (Public 26Q3),-0.104,-1.555
+LINC01653,Damaging Mutations (Public 26Q3),-0.104,-1.555
+LINC02764,Damaging Mutations (Public 26Q3),-0.104,-1.555
+KLRC4,Damaging Mutations (Public 26Q3),-0.104,-1.555
+LINC02261,Damaging Mutations (Public 26Q3),-0.104,-1.555
+SPDYE20P,Damaging Mutations (Public 26Q3),-0.104,-1.555
+KCNH3,Damaging Mutations (Public 26Q3),-0.104,-1.245
+ZMAT4,Damaging Mutations (Public 26Q3),-0.104,-1.489
+SHCBP1L,Damaging Mutations (Public 26Q3),-0.103,-1.153
+STOMACH,Subtype Matrix Public 26Q3,-0.102,-2.577
+DNAI2,Damaging Mutations (Public 26Q3),-0.102,-1.121
+USP4,Damaging Mutations (Public 26Q3),-0.102,-1.879
+ANKRD53,Damaging Mutations (Public 26Q3),-0.102,-1.381
+NOXO1,Damaging Mutations (Public 26Q3),-0.101,-1.319
+HS3ST1,Damaging Mutations (Public 26Q3),-0.099,-1.419
+MAOB,Damaging Mutations (Public 26Q3),-0.099,-1.414
+NAT16,Damaging Mutations (Public 26Q3),-0.099,-1.683
+HNRNPDL,Damaging Mutations (Public 26Q3),-0.099,-1.146
+RAD50,Hotspot Mutations (Public 26Q3),-0.097,-1.937
+STAD,Subtype Matrix Public 26Q3,-0.097,-1.661
+SSH2,Damaging Mutations (Public 26Q3),-0.096,-1.030
+PCBP2,Damaging Mutations (Public 26Q3),0.096,-1.802
+FAAP100,Damaging Mutations (Public 26Q3),-0.096,-1.548
+LINS1,Damaging Mutations (Public 26Q3),0.095,-1.518
+TGFBR1,Damaging Mutations (Public 26Q3),-0.095,-1.354
+ZNF567,Damaging Mutations (Public 26Q3),-0.094,-1.223
+JAG1,Damaging Mutations (Public 26Q3),-0.094,-1.087
+NFE2L1,Damaging Mutations (Public 26Q3),-0.093,-1.030
+GFRA4,Damaging Mutations (Public 26Q3),-0.092,-1.161
+ZNF84,Damaging Mutations (Public 26Q3),0.092,-1.193
+SPATA20,Damaging Mutations (Public 26Q3),-0.092,-1.090
+HEAD_NECK,Subtype Matrix Public 26Q3,0.091,-1.994
+UCN2,Damaging Mutations (Public 26Q3),-0.090,-1.762
+POLR2H,Damaging Mutations (Public 26Q3),-0.090,-1.762
+SPRR2A,Damaging Mutations (Public 26Q3),-0.090,-1.061
+LINC01044,Damaging Mutations (Public 26Q3),-0.090,-1.061
+RAC2,Damaging Mutations (Public 26Q3),-0.090,-1.061
+LINC02044,Damaging Mutations (Public 26Q3),-0.090,-1.061
+WFDC13,Damaging Mutations (Public 26Q3),-0.089,-1.248
+PCDHGB1,Damaging Mutations (Public 26Q3),0.089,-1.065
+TALL,Subtype Matrix Public 26Q3,0.087,-1.236
+CCDC182,Damaging Mutations (Public 26Q3),-0.085,-1.075
+SMAD4,Damaging Mutations (Public 26Q3),-0.085,-1.163
+BREAST,Subtype Matrix Public 26Q3,0.084,-1.593
+IL5RA,Damaging Mutations (Public 26Q3),-0.084,-1.212
+PAAD,Subtype Matrix Public 26Q3,-0.084,-1.858
+PANCREAS,Subtype Matrix Public 26Q3,-0.084,-1.830
+BRCA,Subtype Matrix Public 26Q3,0.081,-1.404
+HNSC,Subtype Matrix Public 26Q3,0.078,-1.501
+DIFG,Subtype Matrix Public 26Q3,0.072,-1.126
+ADIFG,Subtype Matrix Public 26Q3,0.069,-1.022
+OCSC,Subtype Matrix Public 26Q3,0.068,-1.028
