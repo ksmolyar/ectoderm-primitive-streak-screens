@@ -1,5 +1,5 @@
 # depmap
 
-DepMap dependency and co-dependency analyses for UBE2Z (Fig. 6A-C).
+DepMap analysis of UBE2Z dependency in cancer cell lines.
 
 _Scripts to be added._
