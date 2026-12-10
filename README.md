@@ -16,7 +16,20 @@ Analysis code accompanying the paper: _[title, authors, journal, year — to be 
 | [`depmap/`](depmap/) | DepMap analysis of UBE2Z dependency in cancer cell lines. |
 | [`SMAD4_co-IP_mass_spec/`](SMAD4_co-IP_mass_spec/) | GFP-SMAD4 co-IP mass spectrometry (SKI/SKIL interactions). |
 | [`WT_differentiation_timecourse/`](WT_differentiation_timecourse/) | Single-cell CellPlex time course of unperturbed hPSC differentiation. |
-| [`supplementary_data/`](supplementary_data/) | Supplementary tables S1-S4 and sgRNA library tables. |
+| [`supplementary_data/`](supplementary_data/) | Supplementary tables and sgRNA library tables. |
+
+## Figure guide
+
+| Figure panel | Code | Output |
+|---|---|---|
+| Fig. 3H-I, fig. S4G-H | [`western_blot_quantification/`](western_blot_quantification/) | `NANOG_quantification`, `SPOP_quantification` |
+| Fig. 5G | [`depmap/`](depmap/) | `UBE2Z_gene_effect_distribution` |
+| Fig. 5H | [`depmap/`](depmap/) | `UBE2Z_codependencies` |
+| Fig. 5I | [`depmap/`](depmap/) | `WNT_target_expression_all_lines` |
+| fig. S7A | [`depmap/`](depmap/) | `UBE2Z_vs_CTNNB1_all_lines` |
+| fig. S7B | [`depmap/`](depmap/) | `lineage_composition` |
+| fig. S7C | [`depmap/`](depmap/) | `UBE2Z_vs_CTNNB1_by_lineage` |
+| fig. S7D | [`depmap/`](depmap/) | `WNT_target_expression_non_colorectal` |
 
 ## Data availability
 
