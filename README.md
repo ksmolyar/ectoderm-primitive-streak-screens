@@ -12,7 +12,7 @@ Analysis code accompanying the paper: _[title, authors, journal, year — to be 
 | [`suppressor_screen/`](suppressor_screen/) | TBXT suppressor screen in UBE2Z knockout cells. |
 | [`UBE2Z_proteomics/`](UBE2Z_proteomics/) | TMT proteomics of UBE2Z knockdown cells. |
 | [`bulk_RNA-seq/`](bulk_RNA-seq/) | Bulk RNA-seq of CRISPRi knockdowns in C2BBe1 cells and differentiating hPSCs. |
-| [`western_blot_quantification/`](western_blot_quantification/) | Western blot quantification (SPOP knockdown, UBE2Z knockout). |
+| [`western_blot_quantification/`](western_blot_quantification/) | Western blot quantification of SPOP and NANOG after SPOP knockdown. |
 | [`depmap/`](depmap/) | DepMap analysis of UBE2Z dependency in cancer cell lines. |
 | [`SMAD4_co-IP_mass_spec/`](SMAD4_co-IP_mass_spec/) | GFP-SMAD4 co-IP mass spectrometry (SKI/SKIL interactions). |
 | [`WT_differentiation_timecourse/`](WT_differentiation_timecourse/) | Single-cell CellPlex time course of unperturbed hPSC differentiation. |
