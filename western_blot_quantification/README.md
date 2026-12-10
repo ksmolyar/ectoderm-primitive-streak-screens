@@ -1,12 +1,12 @@
 # western_blot_quantification
 
-Western blot quantification of SPOP and NANOG after SPOP knockdown (Fig. 3H-I).
+Western blot quantification of SPOP and NANOG after SPOP knockdown.
 
 | File | Description |
 |---|---|
 | `western_blot_quantification.py` | Quantifies one blot: background correction, vinculin normalization, scaling to Control hPSC, two-way ANOVA with Bonferroni-corrected comparisons, and plot (mean ± SD). |
-| `data_exported_from_fiji/SPOP_upon_SPOP_KD.csv` | Fiji band measurements, SPOP blot (Fig. 3H). |
-| `data_exported_from_fiji/NANOG_upon_SPOP_KD.csv` | Fiji band measurements, NANOG blot, 5-minute exposure (Fig. 3I). |
+| `data_exported_from_fiji/SPOP_upon_SPOP_KD.csv` | Fiji band measurements, SPOP blot. |
+| `data_exported_from_fiji/NANOG_upon_SPOP_KD.csv` | Fiji band measurements, NANOG blot, 5-minute exposure. |
 
 Samples: Control and SPOP CRISPRi knockdown in hPSCs and ectoderm (6 h), n = 3 biological replicates each (12 lanes). Vinculin is the loading control. The same workflow was run on each blot separately.
 
