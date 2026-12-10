@@ -2,8 +2,8 @@
 Western blot quantification for one blot (one protein, one exposure).
 
 This workflow was run separately for each blot in the paper:
-    SPOP   SPOP_KD.csv      (Fig. 3H)
-    NANOG  NANOG_5min.csv   (Fig. 3I; 5-minute exposure)
+    SPOP   data_exported_from_fiji/SPOP_upon_SPOP_KD.csv    (Fig. 3H)
+    NANOG  data_exported_from_fiji/NANOG_upon_SPOP_KD.csv   (Fig. 3I; 5-minute exposure)
 
 Experiment
 ----------
@@ -46,8 +46,8 @@ Outputs (written to output/<protein>_*):
 
 Usage
 -----
-    python western_blot_quantification.py SPOP_KD.csv --protein SPOP
-    python western_blot_quantification.py NANOG_5min.csv --protein NANOG
+    python western_blot_quantification.py data_exported_from_fiji/SPOP_upon_SPOP_KD.csv --protein SPOP
+    python western_blot_quantification.py data_exported_from_fiji/NANOG_upon_SPOP_KD.csv --protein NANOG
 
 Requires: pandas, numpy, scipy, statsmodels, matplotlib, seaborn.
 Source notebook: 260116_WB_quant/SPOP_KD_WB_quantification.ipynb
