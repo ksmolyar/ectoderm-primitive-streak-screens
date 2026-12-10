@@ -23,6 +23,8 @@ Analysis code accompanying the paper: _[title, authors, journal, year — to be 
 | Figure panel | Code | Output |
 |---|---|---|
 | Fig. 3H-I, fig. S4G-H | [`western_blot_quantification/`](western_blot_quantification/) | `NANOG_quantification`, `SPOP_quantification` |
+| Fig. 4I | [`SMAD4_co-IP_mass_spec/`](SMAD4_co-IP_mass_spec/) | `SMAD4_interactors_ectoderm` |
+| fig. S5J | [`SMAD4_co-IP_mass_spec/`](SMAD4_co-IP_mass_spec/) | `SKI_SKIL_abundance_by_cell_state` |
 | Fig. 5G | [`depmap/`](depmap/) | `UBE2Z_gene_effect_distribution` |
 | Fig. 5H | [`depmap/`](depmap/) | `UBE2Z_codependencies` |
 | Fig. 5I | [`depmap/`](depmap/) | `WNT_target_expression_all_lines` |
