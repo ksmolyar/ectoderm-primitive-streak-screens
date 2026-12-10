@@ -1,5 +1,5 @@
 # genome_scale_screens
 
-Genome-scale CRISPRi differentiation and hPSC screens: phenotype calculation, hit calling and figures (Fig. 1, S1).
+Genome-wide CRISPRi screens in hPSCs, primitive streak and ectoderm.
 
 _Scripts to be added._
