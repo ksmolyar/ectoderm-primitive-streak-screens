@@ -1,5 +1,5 @@
 # bulk_RNA-seq
 
-Bulk RNA-seq analyses (C2BBe1 knockdowns, CDH1/CDH3 rescue and related experiments).
+Bulk RNA-seq of CRISPRi knockdowns in C2BBe1 cells and differentiating hPSCs.
 
 _Scripts to be added._
