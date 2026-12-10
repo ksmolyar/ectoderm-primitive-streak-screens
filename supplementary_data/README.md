@@ -1,5 +1,5 @@
 # supplementary_data
 
-Supplementary tables accompanying the paper.
+Supplementary tables S1-S4 and sgRNA library tables.
 
 _Scripts to be added._
