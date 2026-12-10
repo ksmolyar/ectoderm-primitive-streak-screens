@@ -32,6 +32,9 @@ Analysis code accompanying the paper: _[title, authors, journal, year — to be 
 | fig. S7B | [`depmap/`](depmap/) | `lineage_composition` |
 | fig. S7C | [`depmap/`](depmap/) | `UBE2Z_vs_CTNNB1_by_lineage` |
 | fig. S7D | [`depmap/`](depmap/) | `WNT_target_expression_non_colorectal` |
+| Fig. 6C | [`suppressor_screen/`](suppressor_screen/) | `ranked_gene_phenotypes` |
+| fig. S8B | [`suppressor_screen/`](suppressor_screen/) | `sgRNA_phenotypes_selected_genes` |
+| Table S3 | [`suppressor_screen/`](suppressor_screen/) | `gene_phenotypes.csv` |
 
 ## Data availability
 
