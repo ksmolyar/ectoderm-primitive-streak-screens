@@ -14,6 +14,7 @@ Analysis code accompanying the paper: _[title, authors, journal, year — to be 
 | [`bulk_RNA-seq/`](bulk_RNA-seq/) | Bulk RNA-seq of CRISPRi knockdowns in C2BBe1 cells and differentiating hPSCs. |
 | [`western_blot_quantification/`](western_blot_quantification/) | Western blot quantification of SPOP and NANOG after SPOP knockdown. |
 | [`depmap/`](depmap/) | DepMap analysis of UBE2Z dependency in cancer cell lines. |
+| [`C2BBe1_growth_screen/`](C2BBe1_growth_screen/) | Arrayed CRISPRi growth assay in C2BBe1 colorectal carcinoma cells. |
 | [`SMAD4_co-IP_mass_spec/`](SMAD4_co-IP_mass_spec/) | GFP-SMAD4 co-IP mass spectrometry (SKI/SKIL interactions). |
 | [`WT_differentiation_timecourse/`](WT_differentiation_timecourse/) | Single-cell CellPlex time course of unperturbed hPSC differentiation. |
 | [`supplementary_data/`](supplementary_data/) | Supplementary tables and sgRNA library tables. |
@@ -35,6 +36,16 @@ Analysis code accompanying the paper: _[title, authors, journal, year — to be 
 | Fig. 6C | [`suppressor_screen/`](suppressor_screen/) | `ranked_gene_phenotypes` |
 | fig. S8B | [`suppressor_screen/`](suppressor_screen/) | `sgRNA_phenotypes_selected_genes` |
 | Table S3 | [`suppressor_screen/`](suppressor_screen/) | `gene_phenotypes.csv` |
+| Fig. 5K | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `volcano_UBE2Z_KD_day9_WNT` |
+| Fig. 5L | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `WNT_target_heatmap_day11` |
+| Fig. 5M | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `volcano_UBE2Z_KD_day9_markers` |
+| Fig. 5N | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `UBE2Z_vs_CTNNB1_KD_day5` |
+| fig. S7E | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `knockdown_CPM_day5` |
+| fig. S7G | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `volcano_CTNNB1_KD_day5_WNT` |
+| fig. S7H | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `volcano_UBA6_KD_day16_WNT` |
+| fig. S7I | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `GSEA_Hallmark_UBE2Z_KD_day9` |
+| fig. S7J | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `marker_heatmap_day5`, `marker_heatmap_day11` |
+| Table S4 (C2BBe1 set) | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `C2BBe1_WNT_target_set.csv` |
 
 ## Data availability
 
