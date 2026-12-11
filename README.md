@@ -37,7 +37,13 @@ Analysis code accompanying the paper: _[title, authors, journal, year — to be 
 | Fig. 6D | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `WNT_targets_UBE2Z-KO_cadherin_KD` |
 | fig. S1A | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `PCA_WT_vs_CRISPRi` |
 | fig. S1B | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `marker_heatmap_WT_vs_CRISPRi` |
+| fig. S3M | [`WT_differentiation_timecourse/`](WT_differentiation_timecourse/) | `UMAP_timecourse` |
+| fig. S3N | [`WT_differentiation_timecourse/`](WT_differentiation_timecourse/) | `GEP_usage_timecourse` |
+| fig. S5G | [`WT_differentiation_timecourse/`](WT_differentiation_timecourse/) | `hPSC_expression_TGFb_targets` |
+| fig. S5H | [`WT_differentiation_timecourse/`](WT_differentiation_timecourse/) | `pseudobulk_ectoderm_TGFb_targets` |
 | fig. S5J | [`SMAD4_co-IP_mass_spec/`](SMAD4_co-IP_mass_spec/) | `SKI_SKIL_abundance_by_cell_state` |
+| fig. S6D | [`WT_differentiation_timecourse/`](WT_differentiation_timecourse/) | `hPSC_expression_UBE2Z_cascade` |
+| fig. S6E | [`WT_differentiation_timecourse/`](WT_differentiation_timecourse/) | `pseudobulk_streak_UBE2Z_cascade` |
 | fig. S7A | [`depmap/`](depmap/) | `UBE2Z_vs_CTNNB1_all_lines` |
 | fig. S7B | [`depmap/`](depmap/) | `lineage_composition` |
 | fig. S7C | [`depmap/`](depmap/) | `UBE2Z_vs_CTNNB1_by_lineage` |
