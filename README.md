@@ -25,27 +25,34 @@ Analysis code accompanying the paper: _[title, authors, journal, year — to be 
 |---|---|---|
 | Fig. 3H-I, fig. S4G-H | [`western_blot_quantification/`](western_blot_quantification/) | `NANOG_quantification`, `SPOP_quantification` |
 | Fig. 4I | [`SMAD4_co-IP_mass_spec/`](SMAD4_co-IP_mass_spec/) | `SMAD4_interactors_ectoderm` |
-| fig. S5J | [`SMAD4_co-IP_mass_spec/`](SMAD4_co-IP_mass_spec/) | `SKI_SKIL_abundance_by_cell_state` |
 | Fig. 5G | [`depmap/`](depmap/) | `UBE2Z_gene_effect_distribution` |
 | Fig. 5H | [`depmap/`](depmap/) | `UBE2Z_codependencies` |
 | Fig. 5I | [`depmap/`](depmap/) | `WNT_target_expression_all_lines` |
-| fig. S7A | [`depmap/`](depmap/) | `UBE2Z_vs_CTNNB1_all_lines` |
-| fig. S7B | [`depmap/`](depmap/) | `lineage_composition` |
-| fig. S7C | [`depmap/`](depmap/) | `UBE2Z_vs_CTNNB1_by_lineage` |
-| fig. S7D | [`depmap/`](depmap/) | `WNT_target_expression_non_colorectal` |
-| Fig. 6C | [`suppressor_screen/`](suppressor_screen/) | `ranked_gene_phenotypes` |
-| fig. S8B | [`suppressor_screen/`](suppressor_screen/) | `sgRNA_phenotypes_selected_genes` |
-| Table S3 | [`suppressor_screen/`](suppressor_screen/) | `gene_phenotypes.csv` |
 | Fig. 5K | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `volcano_UBE2Z_KD_day9_WNT` |
 | Fig. 5L | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `WNT_target_heatmap_day11` |
 | Fig. 5M | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `volcano_UBE2Z_KD_day9_markers` |
 | Fig. 5N | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `UBE2Z_vs_CTNNB1_KD_day5` |
+| Fig. 6A | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `WNT_targets_UBR_knockdown_heatmap` |
+| Fig. 6C | [`suppressor_screen/`](suppressor_screen/) | `ranked_gene_phenotypes` |
+| Fig. 6D | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `WNT_targets_UBE2Z-KO_cadherin_KD` |
+| fig. S1A | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `PCA_WT_vs_CRISPRi` |
+| fig. S1B | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `marker_heatmap_WT_vs_CRISPRi` |
+| fig. S5J | [`SMAD4_co-IP_mass_spec/`](SMAD4_co-IP_mass_spec/) | `SKI_SKIL_abundance_by_cell_state` |
+| fig. S7A | [`depmap/`](depmap/) | `UBE2Z_vs_CTNNB1_all_lines` |
+| fig. S7B | [`depmap/`](depmap/) | `lineage_composition` |
+| fig. S7C | [`depmap/`](depmap/) | `UBE2Z_vs_CTNNB1_by_lineage` |
+| fig. S7D | [`depmap/`](depmap/) | `WNT_target_expression_non_colorectal` |
 | fig. S7E | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `knockdown_CPM_day5` |
 | fig. S7F | [`C2BBe1_growth_screen/`](C2BBe1_growth_screen/) | `growth_relative_sgRNA_abundance` |
 | fig. S7G | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `volcano_CTNNB1_KD_day5_WNT` |
 | fig. S7H | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `volcano_UBA6_KD_day16_WNT` |
 | fig. S7I | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `GSEA_Hallmark_UBE2Z_KD_day9` |
 | fig. S7J | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `marker_heatmap_day5`, `marker_heatmap_day11` |
+| fig. S8A | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `knockdown_UBE2Z_UBR` |
+| fig. S8B | [`suppressor_screen/`](suppressor_screen/) | `sgRNA_phenotypes_selected_genes` |
+| fig. S8C | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `cadherin_knockdown_UBE2Z-WT` |
+| fig. S8D | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `WNT_targets_UBE2Z-WT_cadherin_KD` |
+| Table S3 | [`suppressor_screen/`](suppressor_screen/) | `gene_phenotypes.csv` |
 | Table S4 (C2BBe1 set) | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `C2BBe1_WNT_target_set.csv` |
 
 ## Data availability
