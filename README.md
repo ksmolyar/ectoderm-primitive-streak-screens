@@ -41,6 +41,7 @@ Analysis code accompanying the paper: _[title, authors, journal, year — to be 
 | Fig. 5M | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `volcano_UBE2Z_KD_day9_markers` |
 | Fig. 5N | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `UBE2Z_vs_CTNNB1_KD_day5` |
 | fig. S7E | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `knockdown_CPM_day5` |
+| fig. S7F | [`C2BBe1_growth_screen/`](C2BBe1_growth_screen/) | `growth_relative_sgRNA_abundance` |
 | fig. S7G | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `volcano_CTNNB1_KD_day5_WNT` |
 | fig. S7H | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `volcano_UBA6_KD_day16_WNT` |
 | fig. S7I | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `GSEA_Hallmark_UBE2Z_KD_day9` |
