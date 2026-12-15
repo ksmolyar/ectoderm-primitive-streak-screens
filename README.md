@@ -35,6 +35,7 @@ Analysis code accompanying the paper: _[title, authors, journal, year — to be 
 | Fig. 6A | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `WNT_targets_UBR_knockdown_heatmap` |
 | Fig. 6C | [`suppressor_screen/`](suppressor_screen/) | `ranked_gene_phenotypes` |
 | Fig. 6D | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `WNT_targets_UBE2Z-KO_cadherin_KD` |
+| Fig. 6E | [`UBE2Z_proteomics/`](UBE2Z_proteomics/) | `cadherin_domain_abundance_CDH1` |
 | fig. S1A | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `PCA_WT_vs_CRISPRi` |
 | fig. S1B | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `marker_heatmap_WT_vs_CRISPRi` |
 | fig. S3M | [`WT_differentiation_timecourse/`](WT_differentiation_timecourse/) | `UMAP_timecourse` |
@@ -58,6 +59,7 @@ Analysis code accompanying the paper: _[title, authors, journal, year — to be 
 | fig. S8B | [`suppressor_screen/`](suppressor_screen/) | `sgRNA_phenotypes_selected_genes` |
 | fig. S8C | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `cadherin_knockdown_UBE2Z-WT` |
 | fig. S8D | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `WNT_targets_UBE2Z-WT_cadherin_KD` |
+| fig. S8E | [`UBE2Z_proteomics/`](UBE2Z_proteomics/) | `cadherin_domain_abundance_CDH3` |
 | Table S3 | [`suppressor_screen/`](suppressor_screen/) | `gene_phenotypes.csv` |
 | Table S4 (C2BBe1 set) | [`bulk_RNA-seq/C2BBe1/`](bulk_RNA-seq/C2BBe1/) | `C2BBe1_WNT_target_set.csv` |
 
