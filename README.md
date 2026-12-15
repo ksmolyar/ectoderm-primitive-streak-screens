@@ -38,6 +38,9 @@ Analysis code accompanying the paper: _[title, authors, journal, year — to be 
 | Fig. 6E | [`UBE2Z_proteomics/`](UBE2Z_proteomics/) | `cadherin_domain_abundance_CDH1` |
 | fig. S1A | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `PCA_WT_vs_CRISPRi` |
 | fig. S1B | [`bulk_RNA-seq/hPSC_differentiation/`](bulk_RNA-seq/hPSC_differentiation/) | `marker_heatmap_WT_vs_CRISPRi` |
+| fig. S2D | [`sublibrary_screens/`](sublibrary_screens/) | `correlation_sublibrary_vs_genome_wide` |
+| fig. S2E | [`sublibrary_screens/`](sublibrary_screens/) | `primitive_streak_18h_sublibrary_vs_genome_wide` |
+| fig. S2F | [`sublibrary_screens/`](sublibrary_screens/) | `ectoderm_18h_sublibrary_vs_genome_wide` |
 | fig. S3M | [`WT_differentiation_timecourse/`](WT_differentiation_timecourse/) | `UMAP_timecourse` |
 | fig. S3N | [`WT_differentiation_timecourse/`](WT_differentiation_timecourse/) | `GEP_usage_timecourse` |
 | fig. S5G | [`WT_differentiation_timecourse/`](WT_differentiation_timecourse/) | `hPSC_expression_TGFb_targets` |
